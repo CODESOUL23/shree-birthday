@@ -5,25 +5,18 @@ import "./App.css";
 import CelebrationPage from "./components/CelebrationPage";
 import Countdown from "./components/Countdown";
 import Effects from "./components/Effects";
-import Gallery from "./components/Gallery";
 import Hearts from "./components/Hearts";
 import MessageCard from "./components/MessageCard";
 import MusicPlayer from "./components/MusicPlayer";
+import WishesSection from "./components/WishesSection";
 
 gsap.registerPlugin(ScrollToPlugin);
 
 function App() {
   const [currentPage, setCurrentPage] = useState(1); // Start at 1 for Countdown page
 
-  // ⚠️ FOR TESTING: Comment out lines 18-21 to reset on every reload
-  // Check localStorage to persist birthday reached state
-  const [birthdayReached, setBirthdayReached] = useState(() => {
-    const saved = localStorage.getItem("birthdayReached");
-    return saved === "true";
-  });
-
-  // ✅ FOR TESTING: Uncomment this line to always show countdown on reload
-  // const [birthdayReached, setBirthdayReached] = useState(false);
+  // Birthday celebration is always accessible
+  const [birthdayReached, setBirthdayReached] = useState(true);
 
   const [showEffects, setShowEffects] = useState(false);
 
@@ -96,16 +89,16 @@ function App() {
           <h1 id="heroTitle">
             {birthdayReached ? (
               <>
-                Happy Birthday <span className="highlight">[Name]</span> 🎂
+                Happy Birthday <span className="highlight">Shree</span> 🎂
               </>
             ) : (
               <>
-                Counting down to <span className="highlight">[Name]'s</span>{" "}
+                Counting down to <span className="highlight">Shree's</span>{" "}
                 special day 🎂
               </>
             )}
           </h1>
-          <p>Your personalized message goes here 💗</p>
+          <p>To the one who makes my heart skip a beat 💗</p>
         </section>
 
         <Countdown
@@ -155,7 +148,7 @@ function App() {
         </button>
         <MessageCard isActive={currentPage === 3} />
         <button className="page-nav-btn" onClick={() => goToPage(4)}>
-          📸 View Our Memories
+          💕 See My Wishes For You
         </button>
       </div>
 
@@ -168,10 +161,10 @@ function App() {
         <button className="back-btn" onClick={() => goToPage(3)}>
           ← Back
         </button>
-        <Gallery isActive={currentPage === 4} />
+        <WishesSection isActive={currentPage === 4} />
         <section className="final">
-          <h2 className="final-message">💖 Forever Yours — [Your Name] 💖</h2>
-          <p className="final-subtitle">Your personalized closing message ✨</p>
+          <h2 className="final-message">💖 Forever Yours — Priyanshu 💖</h2>
+          <p className="final-subtitle">You're my today, tomorrow, and forever ✨</p>
         </section>
       </div>
 

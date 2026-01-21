@@ -13,19 +13,25 @@ function MessageCard({ isActive }) {
   const curtainHintRef = useRef(null);
   const messageContentRef = useRef(null);
 
-  const message = `[Recipient Name],
+  const message = `My Dearest Shree,
 
-Your personalized birthday message goes here.
+Happy Birthday to the most beautiful soul I know! 💕
 
-You can write multiple paragraphs to express your feelings,
-share memories, and make this special day even more memorable.
+Every moment with you feels like a dream I never want to wake up from.
+Your smile lights up my world, and your love makes everything worthwhile.
 
-This template supports multiple lines and formatting,
-so feel free to customize it completely to fit your style.
+On your special day, I just want you to know how grateful I am
+to have you in my life. You're not just my love, you're my best friend,
+my greatest adventure, and my forever happiness.
 
-Happy Birthday! 🎉
+May this year bring you all the joy, love, and dreams you deserve.
+I promise to be there for you, to make you smile, and to love you
+more with each passing day.
 
-— [Your Name]`;
+You mean everything to me, today and always. 💖
+
+Forever Yours,
+— Priyanshu 💝`;
 
   // Handle page transitions
   useEffect(() => {
